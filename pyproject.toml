@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ndnx-locales"
+version = "0.3.1"
+description = "Cross-platform Python localization tools for NEODITRONIX"
+requires-python = ">=3.10"
+dependencies = ["psutil>=7.2,<8"]
+
+[project.optional-dependencies]
+authoring = ["Pillow>=10.4,<14", "fonttools>=4.55,<5"]
+
+[project.scripts]
+ndnx-locales = "ndnx_locales.cli:main"
+
+[tool.setuptools]
+packages = ["ndnx_locales"]

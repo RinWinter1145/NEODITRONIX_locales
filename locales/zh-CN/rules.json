@@ -1,0 +1,52 @@
+[
+  {
+    "pattern": "^Fps Target\\s*\\(\\.\\.\\.\\.Why\\?\\)$",
+    "replacement": "目标帧率（建议至少30）",
+    "flags": "i"
+  },
+  {
+    "pattern": "^Fps Target\\s*(.*)$",
+    "replacement": "目标帧率 $1",
+    "flags": "i"
+  },
+  {
+    "pattern": "^Filters? Quality \\(NEED RESTART\\)\\s*$",
+    "replacement": "滤镜质量（重启生效）",
+    "flags": "i"
+  },
+  {
+    "pattern": "^Filters? Quality \\(NEED RESTART\\).+$",
+    "replacement": "滤镜质量（重启生效）（推荐不超过3）",
+    "flags": "i"
+  },
+  {
+    "pattern": "^Shader Quality \\(NEED RESTART\\)\\s*$",
+    "replacement": "着色器质量（重启生效）",
+    "flags": "i"
+  },
+  {
+    "pattern": "^Shader Quality \\(NEED RESTART\\).+$",
+    "replacement": "着色器质量（重启生效）（推荐不超过3）",
+    "flags": "i"
+  },
+  {
+    "pattern": "^Lane ([1-4])$",
+    "replacement": "轨道$1"
+  },
+  {
+    "pattern": "^Lane ([1-4]):",
+    "replacement": "轨道$1："
+  },
+  {
+    "pattern": "^\\s*(✅\\s*)?Don\\x27t show this again$",
+    "replacement": "$1不再显示"
+  },
+  {
+    "pattern": "^Resume=ESC$",
+    "replacement": "继续=ESC"
+  },
+  {
+    "pattern": "^Fanart by ",
+    "replacement": "同人画作者："
+  }
+]

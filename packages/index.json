@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "packages": [
+    {
+      "locale": "zh-CN",
+      "name": "简体中文",
+      "game_version": "3.0.4",
+      "package_version": "1.0.0",
+      "file": "zh-CN/3.0.4/1.0.0.ndnxlang",
+      "sha256": "cd3ac167027b9eb584089af6aebeb9c805aa2015be1b273b69f23ec61bd46192"
+    }
+  ]
+}

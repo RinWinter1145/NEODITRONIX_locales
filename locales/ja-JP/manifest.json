@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "code": "ja-JP",
+  "name": "日本語",
+  "status": "draft",
+  "fallback": "en",
+  "native_game_locale": "jp",
+  "ui": "ui.json",
+  "rules": "rules.json",
+  "native": "native.json",
+  "preserve": [
+    "AUTOPLAY",
+    "Autoplay",
+    "CPU",
+    "RAM"
+  ],
+  "assets": {},
+  "$schema": "../../schemas/language-pack.schema.json"
+}

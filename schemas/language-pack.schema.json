@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NEODITRONIX language pack v1",
+  "type": "object",
+  "required": ["schema_version", "code", "name", "status", "ui", "assets"],
+  "properties": {
+    "$schema": {"type": "string"},
+    "schema_version": {"const": 1},
+    "code": {"type": "string", "pattern": "^[A-Za-z][A-Za-z0-9-]{1,39}$"},
+    "name": {"type": "string", "minLength": 1},
+    "status": {"enum": ["ready", "draft", "reference"]},
+    "fallback": {"type": "string"},
+    "native_game_locale": {"type": ["string", "null"]},
+    "ui": {"type": "string"},
+    "rules": {"type": "string"},
+    "native": {"type": "string"},
+    "preserve": {"type": "array", "items": {"type": "string"}},
+    "assets": {"type": "object", "additionalProperties": {"type": "string"}},
+    "font": {
+      "type": "object", "required": ["file", "family", "coverage", "license"],
+      "properties": {"file": {"type": "string"}, "family": {"type": "string"}, "coverage": {"type": "string"}, "license": {"type": "string"}, "notice": {"type": "string"}},
+      "additionalProperties": false
+    },
+    "typesetting": {"type": "object", "required": ["file"], "properties": {"file": {"type": "string"}, "index": {"type": "integer", "minimum": 0}}, "additionalProperties": false},
+    "tutorial": {"type": "string"},
+    "icons": {"type": "string"}
+  },
+  "additionalProperties": false
+}

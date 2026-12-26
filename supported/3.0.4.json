@@ -1,0 +1,84 @@
+{
+  "version": "3.0.4",
+  "main": "dist/assets/main-CWTB4q67.js",
+  "main_sha256": "215e73d02f2d8c10e65828f8f685c406c4fb77503a2f4daf5334fd8bde4b49f6",
+  "tutorial_images": 15,
+  "schema_version": 1,
+  "runtime_path": "dist/ndnx-l10n/runtime.js",
+  "prefix": "import \"/ndnx-l10n/runtime.js\";\n",
+  "patches": [
+    {
+      "id": "text",
+      "find": "set text(e){e=String(e??\"\")",
+      "replace": "set text(e){e=globalThis.__ndnxL10n.translate(String(e??\"\"))",
+      "count": 2
+    },
+    {
+      "id": "html",
+      "find": "e=this.sanitiseText(e),this._text",
+      "replace": "e=this.sanitiseText(globalThis.__ndnxL10n.translate(e)),this._text",
+      "count": 1
+    },
+    {
+      "id": "font",
+      "find": "set fontFamily(e){this.fontFamily!==e",
+      "replace": "set fontFamily(e){e=globalThis.__ndnxL10n.fontFamily(e);this.fontFamily!==e",
+      "count": 1
+    },
+    {
+      "id": "warnings",
+      "find": "function Ci(t,e,r,n){if(e==\"en\")return t;",
+      "replace": "function Ci(t,e,r,n){if((r===\"warning1\"||r===\"warning2\")&&(globalThis.__ndnxL10n.nativeGameLocale||globalThis.__ndnxL10n.nativeOverrides.gameplay?.[r])){const z=globalThis.__ndnxL10n.nativeOverrides.gameplay?.[r]??window.fileAPI.getTranslation(globalThis.__ndnxL10n.nativeGameLocale,\"gameplay\",r);if(z)return z;}if(e==\"en\")return t;",
+      "count": 1
+    },
+    {
+      "id": "bitmap-0",
+      "find": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],hte()]",
+      "replace": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],hte(),globalThis.__ndnxL10n.readyGlyphs||\"\"]",
+      "count": 1
+    },
+    {
+      "id": "bitmap-1",
+      "find": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],\"!@#$%^&*()~{}[],.-↺óé_+ \"]",
+      "replace": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],\"!@#$%^&*()~{}[],.-↺óé_+ \",globalThis.__ndnxL10n.readyGlyphs||\"\"]",
+      "count": 2
+    },
+    {
+      "id": "bitmap-2",
+      "find": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],\"!@#$%^&*()~{}[],.:-↺óé_+ \"]",
+      "replace": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],\"!@#$%^&*()~{}[],.:-↺óé_+ \",globalThis.__ndnxL10n.readyGlyphs||\"\"]",
+      "count": 1
+    },
+    {
+      "id": "bitmap-3",
+      "find": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],\"!@#$%^&*()~{}[],.-:↺óé_+ \"]",
+      "replace": "chars:[[\"a\",\"z\"],[\"A\",\"Z\"],[\"0\",\"9\"],\"!@#$%^&*()~{}[],.-:↺óé_+ \",globalThis.__ndnxL10n.readyGlyphs||\"\"]",
+      "count": 1
+    },
+    {
+      "id": "bootstrap",
+      "find": "qfe();export{",
+      "replace": "globalThis.__ndnxL10n.readyGlyphs=globalThis.__ndnxL10n.glyphs;aB();qfe();export{",
+      "count": 1
+    }
+  ],
+  "source_assets": [
+    "dist/tutorial/mousekb/1.png",
+    "dist/tutorial/mousekb/2.png",
+    "dist/tutorial/mousekb/3.png",
+    "dist/tutorial/mousekb/4.png",
+    "dist/tutorial/mousekb/5.png",
+    "dist/tutorial/mousekb/6.png",
+    "dist/tutorial/mousekb/7.png",
+    "dist/tutorial/mousekb/8.png",
+    "dist/tutorial/mousekb/9.png",
+    "dist/tutorial/mousekb/10.png",
+    "dist/tutorial/mousekb/11.png",
+    "dist/tutorial/mousekb/12.png",
+    "dist/tutorial/mousekb/13.png",
+    "dist/tutorial/mousekb/14.png",
+    "dist/tutorial/mousekb/15.png",
+    "dist/settings.png",
+    "dist/changewallpaper.png"
+  ]
+}

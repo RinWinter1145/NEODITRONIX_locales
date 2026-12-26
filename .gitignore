@@ -1,0 +1,11 @@
+.venv/
+node_modules/
+work/
+build/
+backups/
+release/
+__pycache__/
+*.pyc
+*.log
+config.local.json
+.operation.lock

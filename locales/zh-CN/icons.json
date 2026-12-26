@@ -1,0 +1,12 @@
+{
+  "settings.png": {
+    "text": "设置",
+    "top": 66,
+    "size": 16
+  },
+  "changewallpaper.png": {
+    "text": "更换壁纸",
+    "top": 58,
+    "size": 14
+  }
+}

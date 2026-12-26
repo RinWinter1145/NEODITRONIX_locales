@@ -1,0 +1,3 @@
+Renamed subsets of NotoSansCJK-Regular.ttc, face 2.
+Original copyright and license notices are retained in the fonts.
+See OFL.txt for the source font license.

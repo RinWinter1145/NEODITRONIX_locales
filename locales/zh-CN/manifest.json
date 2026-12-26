@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "code": "zh-CN",
+  "name": "简体中文",
+  "status": "ready",
+  "fallback": "en",
+  "native_game_locale": "zh-Hans",
+  "ui": "ui.json",
+  "rules": "rules.json",
+  "native": "native.json",
+  "preserve": [
+    "AUTOPLAY",
+    "Autoplay",
+    "CPU",
+    "RAM"
+  ],
+  "assets": {
+    "dist/tutorial/mousekb/1.png": "assets/tutorial/1.png",
+    "dist/tutorial/mousekb/2.png": "assets/tutorial/2.png",
+    "dist/tutorial/mousekb/3.png": "assets/tutorial/3.png",
+    "dist/tutorial/mousekb/4.png": "assets/tutorial/4.png",
+    "dist/tutorial/mousekb/5.png": "assets/tutorial/5.png",
+    "dist/tutorial/mousekb/6.png": "assets/tutorial/6.png",
+    "dist/tutorial/mousekb/7.png": "assets/tutorial/7.png",
+    "dist/tutorial/mousekb/8.png": "assets/tutorial/8.png",
+    "dist/tutorial/mousekb/9.png": "assets/tutorial/9.png",
+    "dist/tutorial/mousekb/10.png": "assets/tutorial/10.png",
+    "dist/tutorial/mousekb/11.png": "assets/tutorial/11.png",
+    "dist/tutorial/mousekb/12.png": "assets/tutorial/12.png",
+    "dist/tutorial/mousekb/13.png": "assets/tutorial/13.png",
+    "dist/tutorial/mousekb/14.png": "assets/tutorial/14.png",
+    "dist/tutorial/mousekb/15.png": "assets/tutorial/15.png",
+    "dist/settings.png": "assets/ui/settings.png",
+    "dist/changewallpaper.png": "assets/ui/changewallpaper.png"
+  },
+  "font": {
+    "file": "assets/font/ui-font.otf",
+    "family": "NDNX Locale zh-CN UI",
+    "coverage": "assets/font/coverage.json",
+    "license": "assets/font/OFL.txt",
+    "notice": "assets/font/NOTICE.txt"
+  },
+  "typesetting": {
+    "file": "assets/font/typesetting.otf",
+    "index": 0
+  },
+  "tutorial": "tutorial.json",
+  "icons": "icons.json",
+  "$schema": "../../schemas/language-pack.schema.json"
+}

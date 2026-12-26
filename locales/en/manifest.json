@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "code": "en",
+  "name": "English (reference)",
+  "status": "reference",
+  "ui": "ui.json",
+  "preserve": [
+    "AUTOPLAY",
+    "Autoplay",
+    "CPU",
+    "RAM"
+  ],
+  "assets": {},
+  "$schema": "../../schemas/language-pack.schema.json"
+}
